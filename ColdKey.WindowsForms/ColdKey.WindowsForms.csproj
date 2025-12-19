@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net462;net8.0-windows</TargetFrameworks>
+    <RollForward>LatestMajor</RollForward>
+    <LangVersion>latest</LangVersion>
+
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <UseWindowsForms Condition="'$(TargetFramework)' == 'net8.0-windows'">True</UseWindowsForms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ColdKey\ColdKey.csproj" />
+
+    <Reference Include="System.Windows.Forms" Condition="'$(TargetFramework)' == 'net462'" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,6 @@
+<Solution>
+    <Project Path="ColdKey/ColdKey.csproj" />
+    <Project Path="ColdKey.WindowsForms/ColdKey.WindowsForms.csproj" />
+    <Project Path="ColdKey.Wpf/ColdKey.Wpf.csproj" />
+    <Project Path="ColdKey.Input/ColdKey.Input.csproj" />
+</Solution>

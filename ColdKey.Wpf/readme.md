@@ -1,0 +1,3 @@
+# `ColdKey.Wpf`
+
+Contains convenience methods that translate `System.Windows.Input.Key` and `System.Windows.Input.ModifierKeys` values to the VK key codes used by `ColdKey.HotkeyManager`. Makes sense only when your application already has a dependency on `System.Windows` (i.e. `WindowsBase.dll` or `PresentationCore.dll` depending on .NET version), otherwise this will pull in unnecessary dependencies.
